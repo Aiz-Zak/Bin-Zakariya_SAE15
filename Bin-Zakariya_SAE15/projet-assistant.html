@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiman – Mini-Assistant-Santé</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="project-detail">
+            <a href="projets.html" class="back-link">← Retour à tous les projets</a>
+            <h1>Mini-Assistant-Santé : mesure de température, pouls et IMC</h1>
+            <div class="project-meta">📅 Mars – Juin 2025 | 🧑‍🔧 Projet académique personnel</div>
+
+            <div class="project-section">
+                <h2>🎯 Objectifs & enjeux</h2>
+                <p>Créer un dispositif portable permettant à un utilisateur de surveiller ses signes vitaux (température, rythme cardiaque) et son IMC. Enjeu : concevoir un objet connecté simple, robuste et peu coûteux.</p>
+            </div>
+
+            <div class="project-section">
+                <h2>🔧 Ce que j’ai fait (actions concrètes)</h2>
+                <ul>
+                    <li>J’ai sélectionné les capteurs (LM35 pour température, module KY-039 pour pouls).</li>
+                    <li>J’ai programmé l’Arduino UNO en C++ pour lire les capteurs, calculer l’IMC et afficher sur écran LCD.</li>
+                    <li>J’ai réalisé les tests de calibration et la mise en boîtier.</li>
+                </ul>
+            </div>
+
+            <div class="project-section">
+                <h2>📈 Résultats obtenus</h2>
+                <p>Appareil fonctionnel avec une précision acceptable (±0,5°C, ±5 battements). L’IMC est calculé à partir des données saisies (taille/poids).</p>
+            </div>
+
+            <div class="project-section personal">
+                <h2>💬 Ce qui m’a plu / Difficultés</h2>
+                <p><strong>✅ Plaisir :</strong> Voir l’électronique prendre vie et interagir avec le monde physique. Le débogage des capteurs m’a appris la patience et la rigueur.<br>
+                <strong>⚠️ Difficulté :</strong> Gérer le bruit du capteur de pouls – j’ai dû ajouter un filtre numérique simple dans le code.</p>
+            </div>
+
+            <div class="project-section preuves">
+                <h2>📎 Preuves</h2>
+                <ul>
+                    <li><a href="#">📄 Code Arduino commenté (GitHub)</a> (à ajouter)</li>
+                    <li><a href="documents/schema_assistant.png">🖼️ Schéma de montage Fritzing</a></li>
+                    <li><a href="#">🎥 Petite vidéo de démonstration</a> (à tourner)</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Aiman Iskandar – BUT Réseaux & Télécoms</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
