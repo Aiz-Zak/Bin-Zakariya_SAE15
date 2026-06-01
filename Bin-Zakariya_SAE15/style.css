@@ -424,11 +424,22 @@ footer {
 
 
 /* Galerie projets */
+/* Classement par catégories sur la page projets */
+.category-section {
+    margin: 2rem 0;
+}
+.category-title {
+    font-size: 1.8rem;
+    color: #003366;
+    border-left: 5px solid #ffcc00;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
 .projects-gallery {
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
-    justify-content: center;
+    justify-content: flex-start;
 }
 .project-card-link {
     width: 300px;
@@ -450,6 +461,10 @@ footer {
     transform: translateY(-5px);
     box-shadow: 0 6px 12px rgba(0,0,0,0.15);
 }
+.project-card h3 {
+    color: #003366;
+    margin-bottom: 0.5rem;
+}
 .project-category {
     font-size: 0.85rem;
     color: #666;
@@ -464,6 +479,10 @@ footer {
     padding: 5px 12px;
     border-radius: 20px;
     font-size: 0.8rem;
+    transition: background 0.3s;
+}
+.btn-small:hover {
+    background: #002244;
 }
 
 /* Page détail projet */
