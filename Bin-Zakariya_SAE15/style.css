@@ -533,3 +533,8 @@ footer {
 .preuves li {
     margin: 0.5rem 0;
 }
+.project-card img {
+    max-width: 100%; /* pour que l’image s’adapte à la largeur de la carte sans dépasser */
+    border-radius: 5px;
+    margin-top: 0.5rem;
+}
