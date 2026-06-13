@@ -538,3 +538,9 @@ footer {
     border-radius: 5px;
     margin-top: 0.5rem;
 }
+.project-image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}

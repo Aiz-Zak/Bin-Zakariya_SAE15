@@ -12,7 +12,7 @@ console.log("Portfolio d'Aiman – Bienvenue !");
 const filterButtons = document.querySelectorAll('.filter-btn');
 const projects = document.querySelectorAll('.project-card');
 
-if (filterButtons.length) {
+if (filterButtons.length) { // Vérifie si les boutons existent avant d'ajouter les écouteurs
     filterButtons.forEach(btn => {
         btn.addEventListener('click', () => {
             filterButtons.forEach(b => b.classList.remove('active'));
@@ -36,16 +36,19 @@ if (filterButtons.length) {
 let currentProjectIndex = 0;
 let visibleProjects = [];
 
+// Met à jour la liste des projets visibles
 function updateVisibleProjects() {
     visibleProjects = Array.from(projects).filter(p => p.style.display !== 'none');
 }
 
+// Réinitialise l'index de navigation et met à jour les boutons
 function resetNavigationIndex() {
     updateVisibleProjects();
     currentProjectIndex = 0;
     updateNavButtons();
 }
 
+// Met à jour l'état des boutons de navigation
 function updateNavButtons() {
     const prevBtn = document.getElementById('prevProject');
     const nextBtn = document.getElementById('nextProject');
