@@ -538,9 +538,49 @@ footer {
     border-radius: 5px;
     margin-top: 0.5rem;
 }
+
+.project-image { /* Container for project images */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;        /* keep images on one line */
+    align-items: flex-start;  /* align tops, don't stretch heights */
+    gap: 2rem;
+    margin-top: 0.5rem;
+
+}
 .project-image img {
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    display: block;
+    height: 200px;
+    width: 200px;         /* or any fixed size */
+    object-fit: cover;              /* let width scale proportionally */
+    max-width: none;          /* remove max-width:100% — this was forcing full width */
+    border-radius: 5px;
+    margin-top: 0;            /* remove extra margin */
+    display: block;           /* removes inline-image baseline gap */
+}
+
+
+/* Expériences */
+.experience-image {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;        /* keep images on one line */
+    align-items: flex-start;  /* align tops, don't stretch heights */
+    gap: 2rem;
+    margin-top: 0.5rem;
+    /* REMOVE: height, width, overflow, justify-content: flex-start */
+}
+
+.experience-image img {
+    height: 200px;
+    width: 200px;         /* or any fixed size */
+    object-fit: cover;              /* let width scale proportionally */
+    max-width: none;          /* remove max-width:100% — this was forcing full width */
+    border-radius: 5px;
+    margin-top: 0;            /* remove extra margin */
+    display: block;           /* removes inline-image baseline gap */
+}
+
+.experience ul { /* Liste des détails de l'expérience */
+    margin-left: 1.5rem;
+    list-style:circle;
 }
